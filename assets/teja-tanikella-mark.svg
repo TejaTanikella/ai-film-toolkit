@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Teja Tanikella</title>
+  <desc id="d">Two stepped letter Ts inside camera frame corners with a red dot, beside the name Teja Tanikella, writer and director, Hyderabad</desc>
+  <rect width="720" height="200" rx="14" fill="#14201F"/>
+  <g fill="none" stroke="#8FA39B" stroke-width="4" stroke-linecap="square">
+    <path d="M36 62V36H62"/>
+    <path d="M138 36H164V62"/>
+    <path d="M164 138V164H138"/>
+    <path d="M62 164H36V138"/>
+  </g>
+  <g fill="#F4E9D2">
+    <rect x="56" y="60" width="50" height="11"/>
+    <rect x="75.500" y="60" width="11" height="80"/>
+    <rect x="95" y="84" width="50" height="11"/>
+    <rect x="114.500" y="84" width="11" height="56"/>
+  </g>
+  <circle cx="137" cy="65.500" r="6.500" fill="#E2472F"/>
+  <text x="204" y="104" fill="#F4E9D2" font-family="Georgia, 'Times New Roman', serif" font-size="46" textLength="330" lengthAdjust="spacingAndGlyphs">Teja Tanikella</text>
+  <text x="206" y="138" fill="#8FA39B" font-family="Helvetica, Arial, sans-serif" font-size="18">Writer and director, Hyderabad</text>
+</svg>
