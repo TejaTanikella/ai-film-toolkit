@@ -1,3 +1,5 @@
+![Teja Tanikella, writer and director, Hyderabad](assets/teja-tanikella-mark.svg)
+
 # AI Film Toolkit
 
 Prompts, templates and checklists for AI-assisted short films, by Teja Tanikella.
