@@ -4,6 +4,10 @@
 
 Prompts, templates and checklists for AI-assisted short films, by Teja Tanikella.
 
+## Films
+
+- [Amma's Umbrella](projects/ammas-umbrella/README.md): a street vendor, a rainy corner and one voice telling the story. About 90 seconds.
+
 ## What's inside
 
 | Folder | What it's for |
